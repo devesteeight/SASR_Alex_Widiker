@@ -1,0 +1,6 @@
+run                  seeds   first eval succ=1 (k steps)   final eval succ  runtime/seed
+lambda=0 (DQN)          10                  34.0 (0 never)        0.42 +- 0.48       447s
+lambda=0.2              10                  37.0 (0 never)        0.90 +- 0.20       915s
+lambda=0.6              10                  26.0 (0 never)        0.98 +- 0.06       848s
+lambda=1.0              10                  30.5 (0 never)        0.94 +- 0.13       756s
+figures written to figures/ablation_100k_lambda/

@@ -1,0 +1,8 @@
+# headless = true: no interactive e-mail prompt on the first start (it would block the start scripts).
+# The start scripts open the browser themselves.
+[server]
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,4 @@
+run                  seeds   first eval succ=1 (k steps)   final eval succ  runtime/seed
+const -0.3              10                  66.7 (7 never)        0.30 +- 0.46       429s
+const -0.6              10                  63.8 (6 never)        0.38 +- 0.47       425s
+figures written to figures/control_100k/

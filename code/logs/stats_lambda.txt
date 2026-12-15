@@ -1,0 +1,22 @@
+Reference: lambda=0.6 (n=10)
+
+Per-run means (+- std over seeds):
+  run                           n    steps_to_solve (k)   final_success           auc
+  lambda=0.6                   10         26.0 +- 10.9       0.98 +- 0.02    0.78 +- 0.10
+  lambda=0 (DQN)               10         34.0 +- 14.1       0.33 +- 0.29    0.42 +- 0.07
+  lambda=0.2                   10         37.0 +- 20.3       0.94 +- 0.10    0.69 +- 0.24
+  lambda=1.0                   10         30.5 +- 13.1       0.94 +- 0.15    0.70 +- 0.20
+
+Difference run - lambda=0.6: mean [95% bootstrap CI], Mann-Whitney U two-sided p
+  lambda=0 (DQN)
+    steps_to_solve    +8.00 [-2.50, +19.00] k steps  p = 0.2376
+    final_success     -0.66 [-0.82, -0.46]          p = 0.0007
+    auc               -0.36 [-0.44, -0.28]          p = 0.0003
+  lambda=0.2
+    steps_to_solve   +11.00 [-2.50, +26.00] k steps  p = 0.2465
+    final_success     -0.04 [-0.11, +0.01]          p = 0.7085
+    auc               -0.09 [-0.27, +0.05]          p = 0.5700
+  lambda=1.0
+    steps_to_solve    +4.50 [-6.50, +15.00] k steps  p = 0.4671
+    final_success     -0.04 [-0.15, +0.02]          p = 0.8812
+    auc               -0.08 [-0.24, +0.04]          p = 0.3434

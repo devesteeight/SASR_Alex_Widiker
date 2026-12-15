@@ -1,0 +1,4 @@
+run                  seeds   first eval succ=1 (k steps)   final eval succ  runtime/seed
+dqn                      3                  30.0 (0 never)        1.00 +- 0.00       273s
+sasr                     3                  16.7 (0 never)        1.00 +- 0.00       483s
+figures written to figures/prelim_60k/

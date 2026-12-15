@@ -1,0 +1,8 @@
+# Exact versions used to produce all results in results/ (Python 3.11, CPU only).
+gymnasium==1.3.0
+numpy==1.26.0
+torch==2.13.0
+matplotlib==3.8.0
+scipy==1.11.3
+streamlit==1.68.0
+# note: the app does not use st.dataframe, so pyarrow's numpy>=2 requirement does not matter

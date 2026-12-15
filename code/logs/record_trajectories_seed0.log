@@ -1,0 +1,11 @@
+[record s0] step    5000  eps 0.68  train-succ(last20) 0.00  eval-succ 0.00  eval-len 200 |D_S|=0 |D_F|=501  (1s)
+[record s0] step   10000  eps 0.37  train-succ(last20) 0.00  eval-succ 0.00  eval-len 200 |D_S|=0 |D_F|=986  (42s)
+[record s0] step   15000  eps 0.05  train-succ(last20) 0.15  eval-succ 0.40  eval-len 175 |D_S|=48 |D_F|=1446  (85s)
+[record s0] step   20000  eps 0.05  train-succ(last20) 0.90  eval-succ 0.80  eval-len 161 |D_S|=390 |D_F|=1632  (127s)
+[record s0] step   25000  eps 0.05  train-succ(last20) 0.95  eval-succ 1.00  eval-len 138 |D_S|=781 |D_F|=1717  (171s)
+[record s0] step   30000  eps 0.05  train-succ(last20) 0.90  eval-succ 0.20  eval-len 177 |D_S|=1195 |D_F|=1809  (215s)
+[record s0] step   35000  eps 0.05  train-succ(last20) 1.00  eval-succ 1.00  eval-len 111 |D_S|=1672 |D_F|=1809  (260s)
+[record s0] step   40000  eps 0.05  train-succ(last20) 1.00  eval-succ 1.00  eval-len 117 |D_S|=2191 |D_F|=1809  (305s)
+[record s0] step   45000  eps 0.05  train-succ(last20) 1.00  eval-succ 1.00  eval-len 142 |D_S|=2661 |D_F|=1826  (351s)
+[record s0] step   50000  eps 0.05  train-succ(last20) 0.90  eval-succ 1.00  eval-len 114 |D_S|=3116 |D_F|=1865  (398s)
+saved demo_data\trajectories_seed0.npz: 315 episodes, 223 successful, 49970 states

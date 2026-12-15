@@ -1,0 +1,27 @@
+Reference: SASR [-1,0] (n=10)
+
+Per-run means (+- std over seeds):
+  run                           n    steps_to_solve (k)   final_success           auc
+  SASR [-1,0]                  10         26.0 +- 10.9       0.98 +- 0.02    0.78 +- 0.10
+  DQN                          10         34.0 +- 14.1       0.33 +- 0.29    0.42 +- 0.07
+  const -0.3                   10         93.5 +- 18.4       0.31 +- 0.44    0.13 +- 0.19
+  const -0.6                   10         88.5 +- 25.8       0.31 +- 0.37    0.12 +- 0.16
+  SASR [0,1]                   10         19.5 +- 6.1        0.18 +- 0.24    0.33 +- 0.14
+
+Difference run - SASR [-1,0]: mean [95% bootstrap CI], Mann-Whitney U two-sided p
+  DQN
+    steps_to_solve    +8.00 [-2.50, +19.00] k steps  p = 0.2376
+    final_success     -0.66 [-0.82, -0.46]          p = 0.0007
+    auc               -0.36 [-0.44, -0.28]          p = 0.0003
+  const -0.3
+    steps_to_solve   +67.50 [+53.50, +80.00] k steps  p = 0.0001
+    final_success     -0.68 [-0.94, -0.38]          p = 0.0047
+    auc               -0.65 [-0.77, -0.51]          p = 0.0002
+  const -0.6
+    steps_to_solve   +62.50 [+43.50, +78.00] k steps  p = 0.0005
+    final_success     -0.68 [-0.89, -0.44]          p = 0.0007
+    auc               -0.66 [-0.77, -0.54]          p = 0.0002
+  SASR [0,1]
+    steps_to_solve    -6.50 [-14.50, +1.00] k steps  p = 0.1712
+    final_success     -0.80 [-0.93, -0.64]          p = 0.0001
+    auc               -0.45 [-0.55, -0.33]          p = 0.0003

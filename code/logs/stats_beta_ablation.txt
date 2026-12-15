@@ -1,0 +1,17 @@
+Reference: SASR (Beta) (n=10)
+
+Per-run means (+- std over seeds):
+  run                           n    steps_to_solve (k)   final_success           auc
+  SASR (Beta)                  10         26.0 +- 10.9       0.98 +- 0.02    0.78 +- 0.10
+  SASR w/o Beta                10         84.0 +- 26.0       0.40 +- 0.49    0.22 +- 0.27
+  DQN                          10         34.0 +- 14.1       0.33 +- 0.29    0.42 +- 0.07
+
+Difference run - SASR (Beta): mean [95% bootstrap CI], Mann-Whitney U two-sided p
+  SASR w/o Beta
+    steps_to_solve   +58.00 [+40.00, +75.00] k steps  p = 0.0002
+    final_success     -0.58 [-0.88, -0.28]          p = 0.0493
+    auc               -0.56 [-0.73, -0.38]          p = 0.0004
+  DQN
+    steps_to_solve    +8.00 [-2.50, +19.00] k steps  p = 0.2376
+    final_success     -0.66 [-0.82, -0.46]          p = 0.0007
+    auc               -0.36 [-0.44, -0.28]          p = 0.0003

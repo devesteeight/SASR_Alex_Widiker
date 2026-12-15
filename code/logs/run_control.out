@@ -1,0 +1,11 @@
+run                  seeds   first eval succ=1 (k steps)   final eval succ  runtime/seed
+const -0.3              10                  66.7 (7 never)        0.30 +- 0.46       429s
+const -0.6              10                  63.8 (6 never)        0.38 +- 0.47       425s
+figures written to figures/control_100k/
+run                  seeds   first eval succ=1 (k steps)   final eval succ  runtime/seed
+DQN                     10                  34.0 (0 never)        0.42 +- 0.48       447s
+DQN+SASR [-1,0]         10                  26.0 (0 never)        0.98 +- 0.06       848s
+DQN+const -0.3          10                  66.7 (7 never)        0.30 +- 0.46       429s
+DQN+const -0.6          10                  63.8 (6 never)        0.38 +- 0.47       425s
+DQN+SASR [0,1]          10                  19.5 (0 never)        0.32 +- 0.45       685s
+figures written to figures/compare_100k/
